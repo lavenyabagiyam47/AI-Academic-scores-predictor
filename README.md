@@ -31,7 +31,7 @@ Linear Regression implemented using NumPy's least-squares method.
 2. Install the required libraries:
    `pip install numpy pandas matplotlib`
 3. Run the Python file:
-   `python AI-Academic-scores-predictor`
+   `python AI-Academic-scores-predictor.py`
 
 ## Project Purpose
 This project was developed to understand the basics of Machine Learning, data preparation, model training, evaluation, and prediction.
